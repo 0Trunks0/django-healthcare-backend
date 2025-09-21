@@ -29,3 +29,4 @@ class IsPatientOwner(permissions.BasePermission):
             return obj.patient.created_by == request.user
         
         return False
+

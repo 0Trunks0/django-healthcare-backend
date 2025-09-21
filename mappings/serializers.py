@@ -26,3 +26,4 @@ class PatientDoctorMappingCreateSerializer(serializers.ModelSerializer):
     class Meta:
         model = PatientDoctorMapping
         fields = ('patient', 'doctor', 'notes')
+

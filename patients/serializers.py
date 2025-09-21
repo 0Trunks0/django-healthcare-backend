@@ -24,3 +24,4 @@ class PatientCreateSerializer(serializers.ModelSerializer):
         if Patient.objects.filter(email=value).exists():
             raise serializers.ValidationError("Patient with this email already exists")
         return value
+

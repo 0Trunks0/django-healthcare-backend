@@ -20,3 +20,4 @@ class DoctorSerializer(serializers.ModelSerializer):
         if Doctor.objects.exclude(pk=instance.pk if instance else None).filter(email=value).exists():
             raise serializers.ValidationError("Doctor with this email already exists")
         return value
+

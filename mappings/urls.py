@@ -7,3 +7,4 @@ urlpatterns = [
     path('<int:patient_id>/', views.get_patient_doctors, name='get_patient_doctors'),
     path('<int:pk>/delete/', views.delete_mapping, name='delete_mapping'),
 ]
+
